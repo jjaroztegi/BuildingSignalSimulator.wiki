@@ -1,5 +1,7 @@
 # Database Documentation
 
+🇪🇸 [Ver en español](Database.es)
+
 ## Overview
 
 The Building Signal Simulator uses a relational database to store component data, configurations, and quality margins. The database is designed to efficiently manage network components and their technical specifications while supporting the signal calculation and optimization features.

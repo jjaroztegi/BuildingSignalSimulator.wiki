@@ -1,5 +1,7 @@
 # API Reference
 
+🇪🇸 [Ver en español](API-Reference.es)
+
 ## Overview
 
 The Building Signal Simulator provides a RESTful API for interacting with the system. All endpoints return JSON responses and accept JSON payloads where applicable.

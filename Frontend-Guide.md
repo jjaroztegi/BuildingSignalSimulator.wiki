@@ -1,5 +1,7 @@
 # Frontend Guide
 
+🇪🇸 [Ver en español](Frontend-Guide.es)
+
 ## Overview
 
 The Building Signal Simulator frontend is built using vanilla JavaScript with ES6 modules, HTML5, and Tailwind CSS. The interface is designed to be responsive, intuitive, and follows modern web development practices.

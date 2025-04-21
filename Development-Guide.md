@@ -1,5 +1,7 @@
 # Development Guide
 
+🇪🇸 [Ver en español](Development-Guide.es)
+
 ## Development Environment Setup
 
 ### Prerequisites

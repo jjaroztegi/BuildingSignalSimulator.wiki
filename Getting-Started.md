@@ -1,5 +1,7 @@
 # Getting Started
 
+🇪🇸 [Ver en español](Getting-Started.es)
+
 This guide will help you set up and run the Building Signal Simulator on your system.
 
 ## Prerequisites

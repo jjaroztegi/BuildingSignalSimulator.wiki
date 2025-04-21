@@ -1,5 +1,7 @@
 # Building Signal Simulator Wiki
 
+🇪🇸 [Ver en español](Home.es)
+
 Welcome to the Building Signal Simulator Wiki! This documentation will help you understand, set up, and use the Building Signal Simulator application.
 
 ## Overview

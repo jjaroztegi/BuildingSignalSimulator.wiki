@@ -1,5 +1,7 @@
 # Architecture
 
+🇪🇸 [Ver en español](Architecture.es)
+
 ## Overview
 
 The Building Signal Simulator is built using a three-tier architecture:
